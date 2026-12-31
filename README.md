@@ -95,7 +95,7 @@ The results are in the last cell of the notebook.
 
 - Python, LangGraph, LangChain, SQLite, pandas, Google Colab
 - `openai/gpt-oss-120b` through Groq
-- Claude was used as an AI assistant to design and write the code and documentation
+- AI assistant: Claude (code debugging and documentation support)
 
 ## Installation and Setup Instructions
 
